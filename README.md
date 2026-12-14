@@ -24,6 +24,8 @@ node main.ts
 This prints the entry to stdout and writes it to `/output/entry.txt`
 (falling back to `./output/entry.txt` when `/output` is not writable).
 The script also asserts the gate: 1–160 characters and exactly one sentence.
+It refuses to emit anything if the wording ever drifts outside that gate,
+so the file on disk always matches the judged entry.
 
 ## License
 
